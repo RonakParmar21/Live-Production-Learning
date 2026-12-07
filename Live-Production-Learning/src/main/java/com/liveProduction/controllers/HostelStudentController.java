@@ -24,7 +24,7 @@ public class HostelStudentController {
         this.hostelStudentService = hostelStudentService;
     }
 
-    @GetMapping(path = "/{hostelStudentId")
+    @GetMapping(path = "/{hostelStudentId}")
     public ResponseEntity<HostelStudentDTO> getHostelStudentById(@PathVariable(name = "hostelStudentId") Long id) {
         Optional<HostelStudentDTO> hostelStudentDTO = hostelStudentService.getHostelStudentById(id);
 
